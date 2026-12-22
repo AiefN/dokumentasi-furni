@@ -1,0 +1,563 @@
+<!DOCTYPE html>
+<html lang="id">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta name="description" content="Dokumentasi Furni — system overview and documentation.">
+        <title>Dokumentasi Furni — System Overview</title>
+        <link rel="preload" as="style" href="/build/assets/app-BMlSAWfD.css" /><link rel="modulepreload" as="script" href="/build/assets/app-xgnr4G3x.js" /><link rel="stylesheet" href="/build/assets/app-BMlSAWfD.css" /><script type="module" src="/build/assets/app-xgnr4G3x.js"></script>    </head>
+    <body>
+        <header class="site-header" data-header>
+    <div class="container nav-shell">
+        <a class="brand" href="" aria-label="Dokumentasi Furni home">
+            <span class="brand-mark" aria-hidden="true">P</span>
+            <span>Dokumentasi Furni</span>
+        </a>
+
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-navigation" data-menu-toggle>
+            <span>Menu</span>
+            <span class="menu-icon" aria-hidden="true"><i></i><i></i></span>
+        </button>
+
+        <nav class="primary-nav" id="primary-navigation" data-navigation aria-label="Navigasi utama">
+            <a href="#overview">Overview</a>
+            <a href="#roles">User Roles</a>
+            <a href="#documentation">Documentation</a>
+            <a href="#permissions">Permissions</a>
+        </nav>
+
+        <a class="nav-cta" href="#documentation">Buka Dokumentasi <span aria-hidden="true">↗</span></a>
+    </div>
+</header>
+
+        <main id="main-content">
+                <section class="hero-section" aria-labelledby="hero-title">
+    <div class="container hero-grid">
+        <div class="hero-copy">
+            <p class="eyebrow"><span class="eyebrow-dot"></span> Dokumentasi Furni / 2026</p>
+            <h1 id="hero-title">
+                <span class="hero-word">System</span>
+                <span class="hero-word">Overview</span>
+                <em class="hero-word">&amp;</em>
+                <span class="hero-word">Documentation</span>
+            </h1>
+            <p class="hero-description">Satu ruang ringkas untuk memahami alur sistem, peran pengguna, dan aturan akses dalam Furni.</p>
+            <div class="hero-actions">
+                <a class="button button-dark" href="#documentation">Jelajahi Dokumentasi <span aria-hidden="true">↗</span></a>
+                <a class="button button-text" href="#roles">Lihat User Roles <span aria-hidden="true">↓</span></a>
+            </div>
+        </div>
+
+        <div class="system-visual" aria-label="Ringkasan sistem Furni">
+            <div class="visual-topline"><span>System map</span><span>v.01</span></div>
+            <div class="visual-canvas visual-console">
+                <div class="console-code">
+                    <span class="code-muted">const</span> <span class="code-blue">furniSystem</span> = {<br>
+                    &nbsp;&nbsp;roles: <span class="code-accent">3</span>,<br>
+                    &nbsp;&nbsp;access: <span class="code-string">'role-based'</span>,<br>
+                    &nbsp;&nbsp;status: <span class="code-string">'ready'</span><br>
+                    };
+                </div>
+                <div class="console-status"><span class="status-pulse"></span><span>All systems operational</span></div>
+                <div class="console-bars" aria-hidden="true">
+                    <i class="console-bar console-bar-1"></i>
+                    <i class="console-bar console-bar-2"></i>
+                    <i class="console-bar console-bar-3"></i>
+                    <i class="console-bar console-bar-4"></i>
+                    <i class="console-bar console-bar-5"></i>
+                    <i class="console-bar console-bar-6"></i>
+                    <i class="console-bar console-bar-7"></i>
+                    <i class="console-bar console-bar-8"></i>
+                </div>
+                <div class="console-role console-customer"><b>01</b><strong>Customer</strong><small>Request access</small></div>
+                <div class="console-role console-admin"><b>02</b><strong>Admin</strong><small>Manage workflow</small></div>
+                <div class="console-role console-super"><b>03</b><strong>Super Admin</strong><small>Full control</small></div>
+            </div>
+            <div class="visual-caption"><span>01 — 03</span><span>Roles &amp; access hierarchy</span></div>
+        </div>
+    </div>
+
+    <div class="container hero-meta" id="overview">
+        <span>Built for clarity</span>
+        <span class="meta-line"></span>
+        <span>Overview / Roles / Docs / Permissions</span>
+    </div>
+</section>
+
+    <section class="intro-section" aria-labelledby="intro-title">
+        <div class="container intro-grid">
+            <p class="eyebrow">/ About this page</p>
+            <div>
+                <h2 id="intro-title">Kenali fitur utama toko.</h2>
+                <p class="intro-copy">Lihat ringkasan fitur pelanggan dan admin, hasil pengujian produk, serta cara kerja notifikasi email.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="roles-section dark-section" id="roles" aria-labelledby="roles-title">
+    <div class="container">
+        <div class="section-heading section-heading-light">
+            <div>
+                <p class="eyebrow">User roles</p>
+                <h2 id="roles-title">Who uses the system.</h2>
+            </div>
+            <p>Setiap role memiliki ruang kerja dan tanggung jawab yang berbeda dalam alur Furni.</p>
+        </div>
+        <div class="role-list">
+            <a class="role-card" href="#customer-docs">
+                <span class="role-icon">01</span>
+                <div>
+                    <h3>Customer</h3>
+                    <p>Menjelajah produk, melakukan pembelian, dan memantau pesanan.</p>
+                </div>
+                <span class="role-arrow">↗</span>
+            </a>
+            <a class="role-card" href="#admin-docs">
+                <span class="role-icon">02</span>
+                <div>
+                    <h3>Admin</h3>
+                    <p>Mengelola produk, pesanan, pelanggan, dan operasional toko.</p>
+                </div>
+                <span class="role-arrow">↗</span>
+            </a>
+            <a class="role-card" href="#super-admin-docs">
+                <span class="role-icon">03</span>
+                <div>
+                    <h3>Super Admin</h3>
+                    <p>Mengelola fitur admin dan akun admin dengan akses lebih luas.</p>
+                </div>
+                <span class="role-arrow">↗</span>
+            </a>
+        </div>
+    </div>
+</section>
+    <section class="documentation-section" id="documentation" aria-labelledby="documentation-title">
+    <div class="container">
+        <div class="section-heading">
+            <div>
+                <p class="eyebrow">Dokumentasi</p>
+                <h2 id="documentation-title">Panduan fitur utama.</h2>
+            </div>
+            <p>Pilih bagian untuk melihat ringkasan fitur pelanggan, admin, pengujian, dan notifikasi email.</p>
+        </div>
+        <div class="documentation-grid">
+            <a class="documentation-card" href="#customer-docs">
+                <span class="doc-number">01</span>
+                <h3>Fitur Pelanggan</h3>
+                <p>Katalog, keranjang, checkout, dan pesanan.</p>
+                <span class="doc-link">Lihat ringkasan ↗</span>
+            </a>
+            <a class="documentation-card" href="#admin-docs">
+                <span class="doc-number">02</span>
+                <h3>Fitur Admin</h3>
+                <p>Pengelolaan toko dan batasan fitur.</p>
+                <span class="doc-link">Lihat ringkasan ↗</span>
+            </a>
+            <a class="documentation-card" href="#super-admin-docs">
+                <span class="doc-number">03</span>
+                <h3>Fitur Super Admin</h3>
+                <p>Seluruh kemampuan Admin dan akses tambahan Super Admin.</p>
+                <span class="doc-link">Lihat ringkasan ↗</span>
+            </a>
+            <a class="documentation-card" href="#crud-docs">
+                <span class="doc-number">04</span>
+                <h3>Pengujian CRUD</h3>
+                <p>Hasil pengujian tambah, lihat, ubah, dan hapus produk.</p>
+                <span class="doc-link">Lihat hasil ↗</span>
+            </a>
+            <a class="documentation-card" href="#email-notification-docs">
+                <span class="doc-number">05</span>
+                <h3>Notifikasi Email</h3>
+                <p>Email formulir kontak dan pesanan baru.</p>
+                <span class="doc-link">Lihat panduan ↗</span>
+            </a>
+        </div>
+    </div>
+</section>
+    <section class="documentation-list-section" id="documentation-list" aria-labelledby="documentation-list-title">
+    <div class="container">
+        <div class="documentation-list-intro">
+            <div>
+                <p class="eyebrow">Ringkasan fitur</p>
+                <h2 id="documentation-list-title">Dokumentasi Furni</h2>
+            </div>
+            <p>Ringkasan fitur dan hasil pengujian. Bagian yang masih perlu diperiksa ditandai agar mudah ditemukan.</p>
+        </div>
+
+        <nav class="documentation-category-nav" aria-label="Kategori dokumentasi">
+                            <a href="#customer-docs">Fitur Pelanggan <span aria-hidden="true">↓</span></a>
+                            <a href="#admin-docs">Fitur Admin <span aria-hidden="true">↓</span></a>
+                            <a href="#super-admin-docs">Fitur Super Admin <span aria-hidden="true">↓</span></a>
+                            <a href="#crud-docs">Pengujian CRUD Produk <span aria-hidden="true">↓</span></a>
+                            <a href="#email-notification-docs">Notifikasi Email <span aria-hidden="true">↓</span></a>
+                    </nav>
+
+        <div class="documentation-categories">
+                            <article class="documentation-category motion-reveal" id="customer-docs" aria-labelledby="customer-docs-title">
+    <div class="documentation-category-heading">
+        <div>
+            <p class="eyebrow">01 / Pelanggan</p>
+            <h3 id="customer-docs-title">Fitur Pelanggan</h3>
+        </div>
+        <p>Ringkasan fitur untuk menjelajah produk, bertransaksi, dan memantau pesanan.</p>
+    </div>
+
+    <div class="documentation-items">
+                    <article class="documentation-item motion-stagger">
+                <div>
+                    <h4>Halaman publik &amp; katalog</h4>
+                    <p>Lihat informasi toko dan produk. Cari produk dengan saran otomatis, filter halaman berisi 5 produk, lalu cek stok, ulasan, dan varian.</p>
+                </div>
+                <span class="documentation-status documentation-status-tersedia">
+                    Tersedia
+                </span>
+            </article>
+                    <article class="documentation-item motion-stagger">
+                <div>
+                    <h4>Akun &amp; akses</h4>
+                    <p>Masuk dan keluar sebagai member. Akun banned ditolak; akun suspended tetap dapat menjelajah, tetapi tidak dapat checkout atau mengirim ulasan.</p>
+                </div>
+                <span class="documentation-status documentation-status-tersedia">
+                    Tersedia
+                </span>
+            </article>
+                    <article class="documentation-item motion-stagger">
+                <div>
+                    <h4>Keranjang &amp; checkout</h4>
+                    <p>Kelola keranjang dan varian produk, pilih atau simpan alamat, gunakan kupon, cek ongkir, lalu pilih pembayaran bank atau QR. Pesanan menahan stok selama 30 menit.</p>
+                </div>
+                <span class="documentation-status documentation-status-tersedia">
+                    Tersedia
+                </span>
+            </article>
+                    <article class="documentation-item motion-stagger">
+                <div>
+                    <h4>Pesanan &amp; pembayaran</h4>
+                    <p>Pantau status pesanan, bayar dengan QR atau unggah bukti transfer (maks. 8 MB), batalkan pesanan yang memenuhi syarat, atau beli ulang.</p>
+                </div>
+                <span class="documentation-status documentation-status-tersedia">
+                    Tersedia
+                </span>
+            </article>
+                    <article class="documentation-item motion-stagger">
+                <div>
+                    <h4>Tracking, retur &amp; ulasan</h4>
+                    <p>Lacak pengiriman melalui Biteship atau mode simulasi. Ajukan retur untuk pesanan berproteksi, dan kirim ulasan dengan rating 1–5.</p>
+                </div>
+                <span class="documentation-status documentation-status-tersedia">
+                    Tersedia
+                </span>
+            </article>
+            </div>
+</article>
+                            <article class="documentation-category motion-reveal" id="admin-docs" aria-labelledby="admin-docs-title">
+    <div class="documentation-category-heading">
+        <div>
+            <p class="eyebrow">02 / Admin</p>
+            <h3 id="admin-docs-title">Fitur Admin</h3>
+        </div>
+        <p>Admin dan Super Admin mengelola operasional toko sesuai batas akses masing-masing.</p>
+    </div>
+
+    <div class="documentation-items">
+                    <article class="documentation-item motion-stagger">
+                <div>
+                    <h4>Dashboard</h4>
+                    <p>Lihat ringkasan penjualan, pesanan, produk, pelanggan, retur, stok rendah, dan produk terlaris.</p>
+                </div>
+                <span class="documentation-status documentation-status-tersedia">
+                    Tersedia
+                </span>
+            </article>
+                    <article class="documentation-item motion-stagger">
+                <div>
+                    <h4>Produk</h4>
+                    <p>Lihat, tambah, ubah, dan hapus produk serta kelola gambar (JPEG, PNG, JPG, atau WEBP; maks. 2 MB).</p>
+                </div>
+                <span class="documentation-status documentation-status-tersedia">
+                    Tersedia
+                </span>
+            </article>
+                    <article class="documentation-item motion-stagger">
+                <div>
+                    <h4>Varian produk</h4>
+                    <p>Lihat, tambah, ubah, dan hapus varian produk untuk menjaga pilihan produk tetap lengkap.</p>
+                </div>
+                <span class="documentation-status documentation-status-tersedia">
+                    Tersedia
+                </span>
+            </article>
+                    <article class="documentation-item motion-stagger">
+                <div>
+                    <h4>Pesanan &amp; pengiriman</h4>
+                    <p>Periksa pembayaran, ubah status pesanan, kelola resi, dan lihat riwayat tracking. Perubahan status tertentu juga memperbarui stok.</p>
+                </div>
+                <span class="documentation-status documentation-status-tersedia">
+                    Tersedia
+                </span>
+            </article>
+                    <article class="documentation-item motion-stagger">
+                <div>
+                    <h4>Kupon</h4>
+                    <p>Buat, lihat, ubah, dan hapus kupon nominal atau persentase dengan minimum belanja dan masa berlaku.</p>
+                </div>
+                <span class="documentation-status documentation-status-tersedia">
+                    Tersedia
+                </span>
+            </article>
+                    <article class="documentation-item motion-stagger">
+                <div>
+                    <h4>Pelanggan &amp; akun admin</h4>
+                    <p>Filter pelanggan dan ubah status akun. Admin biasa tidak dapat mengubah akun Admin atau Super Admin; Super Admin dapat mengelola akun admin.</p>
+                </div>
+                <span class="documentation-status documentation-status-tersedia">
+                    Tersedia
+                </span>
+            </article>
+                    <article class="documentation-item motion-stagger">
+                <div>
+                    <h4>Retur &amp; laporan</h4>
+                    <p>Tinjau dan setujui atau tolak retur. Lihat laporan penjualan berdasarkan tanggal dan status, lalu ekspor ke Excel.</p>
+                </div>
+                <span class="documentation-status documentation-status-tersedia">
+                    Tersedia
+                </span>
+            </article>
+            </div>
+</article>
+                            <article class="documentation-category motion-reveal" id="super-admin-docs" aria-labelledby="super-admin-docs-title">
+    <div class="documentation-category-heading">
+        <div>
+            <p class="eyebrow">03 / Super Admin</p>
+            <h3 id="super-admin-docs-title">Fitur Super Admin</h3>
+        </div>
+        <p>Super Admin memiliki seluruh kemampuan Admin serta akses tambahan untuk mengelola akun dan konfigurasi sistem.</p>
+    </div>
+
+    <div class="documentation-items">
+                    <article class="documentation-item motion-stagger">
+                <div>
+                    <h4>Seluruh fitur Admin</h4>
+                    <p>Menggunakan semua fitur operasional Admin, termasuk dashboard, produk, pesanan, pelanggan, kupon, retur, laporan, dan pengaturan.</p>
+                </div>
+                <span class="documentation-status documentation-status-tersedia">
+                    Tersedia
+                </span>
+            </article>
+                    <article class="documentation-item motion-stagger">
+                <div>
+                    <h4>Kelola akun Admin</h4>
+                    <p>Menambah, melihat, memperbarui, dan menonaktifkan akun Admin.</p>
+                </div>
+                <span class="documentation-status documentation-status-tersedia">
+                    Tersedia
+                </span>
+            </article>
+                    <article class="documentation-item motion-stagger">
+                <div>
+                    <h4>Kelola hak akses Admin</h4>
+                    <p>Menentukan atau memperbarui batas akses Admin sesuai kebutuhan operasional.</p>
+                </div>
+                <span class="documentation-status documentation-status-tersedia">
+                    Tersedia
+                </span>
+            </article>
+                    <article class="documentation-item motion-stagger">
+                <div>
+                    <h4>Pengaturan &amp; aktivitas</h4>
+                    <p>Mengatur tema website dan melihat seluruh catatan aktivitas sistem.</p>
+                </div>
+                <span class="documentation-status documentation-status-tersedia">
+                    Tersedia
+                </span>
+            </article>
+                    <article class="documentation-item motion-stagger">
+                <div>
+                    <h4>Pengembalian dana otomatis</h4>
+                    <p>Mengatur dan memantau proses pengembalian dana otomatis untuk pesanan yang memenuhi syarat.</p>
+                </div>
+                <span class="documentation-status documentation-status-tersedia">
+                    Tersedia
+                </span>
+            </article>
+                    <article class="documentation-item motion-stagger">
+                <div>
+                    <h4>Hapus pelanggan &amp; edit akun Admin</h4>
+                    <p>Menghapus data pelanggan serta mengubah akun Admin. Fitur ini hanya dapat dilakukan oleh Super Admin.</p>
+                </div>
+                <span class="documentation-status documentation-status-tersedia">
+                    Tersedia
+                </span>
+            </article>
+                    <article class="documentation-item motion-stagger">
+                <div>
+                    <h4>Konfigurasi sistem</h4>
+                    <p>Mengelola konfigurasi sistem dan aturan operasional yang tidak dapat diubah oleh Admin biasa.</p>
+                </div>
+                <span class="documentation-status documentation-status-tersedia">
+                    Tersedia
+                </span>
+            </article>
+            </div>
+</article>
+                            <article class="documentation-category motion-reveal" id="crud-docs" aria-labelledby="crud-docs-title">
+    <div class="documentation-category-heading">
+        <div>
+            <p class="eyebrow">04 / Pengujian</p>
+            <h3 id="crud-docs-title">Pengujian CRUD Produk</h3>
+        </div>
+        <p>Pengujian dasar pengelolaan produk menggunakan akun Super Admin.</p>
+    </div>
+
+    <div class="documentation-items">
+                    <article class="documentation-item motion-stagger">
+                <div>
+                    <h4>Create — tambah produk</h4>
+                    <p>Isi nama, harga, stok, berat, deskripsi, dan gambar, lalu simpan produk.</p>
+                </div>
+                <span class="documentation-status documentation-status-berhasil">
+                    Berhasil
+                </span>
+            </article>
+                    <article class="documentation-item motion-stagger">
+                <div>
+                    <h4>Read — lihat produk</h4>
+                    <p>Pastikan produk yang tersimpan muncul di halaman daftar produk.</p>
+                </div>
+                <span class="documentation-status documentation-status-berhasil">
+                    Berhasil
+                </span>
+            </article>
+                    <article class="documentation-item motion-stagger">
+                <div>
+                    <h4>Update — ubah produk</h4>
+                    <p>Ubah informasi produk, simpan, lalu pastikan perubahan tampil.</p>
+                </div>
+                <span class="documentation-status documentation-status-berhasil">
+                    Berhasil
+                </span>
+            </article>
+                    <article class="documentation-item motion-stagger">
+                <div>
+                    <h4>Delete — hapus produk</h4>
+                    <p>Hapus produk dan pastikan produk tidak lagi muncul di daftar.</p>
+                </div>
+                <span class="documentation-status documentation-status-berhasil">
+                    Berhasil
+                </span>
+            </article>
+            </div>
+</article>
+                            <article class="documentation-category motion-reveal" id="email-notification-docs" aria-labelledby="email-notification-docs-title">
+    <div class="documentation-category-heading">
+        <div>
+            <p class="eyebrow">05 / Email</p>
+            <h3 id="email-notification-docs-title">Notifikasi Email</h3>
+        </div>
+        <p>Email dikirim kepada Admin saat ada pesan kontak atau pesanan baru.</p>
+    </div>
+
+    <div class="documentation-items">
+                    <article class="documentation-item motion-stagger">
+                <div>
+                    <h4>Pesan dari formulir kontak</h4>
+                    <p>Email memuat nama, alamat email, dan pesan yang dikirim melalui halaman Contact.</p>
+                </div>
+                <span class="documentation-status documentation-status-terimplementasi">
+                    Terimplementasi
+                </span>
+            </article>
+                    <article class="documentation-item motion-stagger">
+                <div>
+                    <h4>Pesanan baru</h4>
+                    <p>Email dikirim setelah checkout dan memuat nomor pesanan, data pelanggan, detail produk, serta total pembayaran.</p>
+                </div>
+                <span class="documentation-status documentation-status-terimplementasi">
+                    Terimplementasi
+                </span>
+            </article>
+                    <article class="documentation-item motion-stagger">
+                <div>
+                    <h4>Cara menguji</h4>
+                    <p>Atur email di file .env, kirim formulir kontak dan lakukan checkout, lalu periksa kotak masuk Admin.</p>
+                </div>
+                <span class="documentation-status documentation-status-panduan">
+                    Panduan
+                </span>
+            </article>
+            </div>
+</article>
+                    </div>
+    </div>
+</section>
+    <section class="permissions-section" id="permissions" aria-labelledby="permissions-title">
+    <div class="container permissions-grid">
+        <div>
+            <p class="eyebrow">Hak akses</p>
+            <h2 id="permissions-title">Akses sesuai peran.</h2>
+            <p class="permissions-copy">Setiap pengguna mendapat akses sesuai tanggung jawabnya di toko.</p>
+        </div>
+        <div class="permission-table" role="table" aria-label="Ringkasan hak akses">
+            <div class="permission-row permission-header" role="row">
+                <span>Fitur</span>
+                <span>Customer</span>
+                <span>Admin</span>
+                <span>Super Admin</span>
+            </div>
+            <div class="permission-row" role="row">
+                <span>Lihat katalog</span>
+                <span>✓</span>
+                <span>✓</span>
+                <span>✓</span>
+            </div>
+            <div class="permission-row" role="row">
+                <span>Kelola toko</span>
+                <span>—</span>
+                <span>✓</span>
+                <span>✓</span>
+            </div>
+            <div class="permission-row" role="row">
+                <span>Kelola akun admin</span>
+                <span>—</span>
+                <span>—</span>
+                <span>✓</span>
+            </div>
+        </div>
+    </div>
+</section>
+        </main>
+
+        <footer class="site-footer">
+    <div class="container footer-main">
+        <div class="footer-brand">
+            <a class="brand" href="" aria-label="Dokumentasi Furni home">
+                <span class="brand-mark" aria-hidden="true">P</span>
+                <span>Dokumentasi Furni</span>
+            </a>
+            <p>Overview dan dokumentasi sistem yang dirancang untuk akses informasi yang lebih jelas.</p>
+        </div>
+        <div class="footer-column">
+            <h3>Explore</h3>
+            <a href="#overview">Overview</a>
+            <a href="#roles">User Roles</a>
+            <a href="#documentation">Documentation</a>
+        </div>
+        <div class="footer-column">
+            <h3>System</h3>
+            <a href="#permissions">Permissions</a>
+            <a href="#documentation">Features</a>
+            <a href="#roles">Access flow</a>
+        </div>
+        <div class="footer-column">
+            <h3>Project</h3>
+            <span>Laravel Blade</span>
+            <span>Furni / 2026</span>
+        </div>
+    </div>
+    <div class="container footer-bottom">
+        <span>&copy; 2026 Dokumentasi Furni. All rights reserved.</span>
+        <a href="#overview">Back to top &uarr;</a>
+    </div>
+</footer>
+    </body>
+</html>
