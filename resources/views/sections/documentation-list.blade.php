@@ -2,10 +2,10 @@
     <div class="container">
         <div class="documentation-list-intro">
             <div>
-                <p class="eyebrow">Ringkasan fitur</p>
+                <p class="eyebrow">Panduan dan spesifikasi</p>
                 <h2 id="documentation-list-title">Dokumentasi Furni</h2>
             </div>
-            <p>Ringkasan fitur dan hasil pengujian. Bagian yang masih perlu diperiksa ditandai agar mudah ditemukan.</p>
+            <p>Daftar fitur dikelompokkan per area, dilengkapi alur, hak akses, batasan, dan hasil pengujian.</p>
         </div>
 
         <nav class="documentation-category-nav" aria-label="Kategori dokumentasi">

@@ -7,9 +7,9 @@ const initOverview = () => {
     document.body.classList.add('motion-ready');
 
     const revealTargets = document.querySelectorAll(
-        '.intro-section, .roles-section, .documentation-section, .documentation-category, .documentation-list-section, .permissions-section, .site-footer',
+        '.intro-section, .roles-section, .documentation-section, .permissions-section, .site-footer',
     );
-    const staggerTargets = document.querySelectorAll('.role-card, .documentation-card, .documentation-item, .permission-row');
+    const staggerTargets = document.querySelectorAll('.role-card, .documentation-card, .documentation-feature, .permission-row');
 
     revealTargets.forEach((element) => element.classList.add('motion-reveal'));
     staggerTargets.forEach((element, index) => {
