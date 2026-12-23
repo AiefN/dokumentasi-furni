@@ -10,7 +10,7 @@
 <article class="documentation-category" id="{{ $category['id'] }}" aria-labelledby="{{ $category['id'] }}-title">
     <div class="documentation-category-heading">
         <div>
-            <p class="eyebrow">{{ $category['label'] }} {{ $category['doc_code'] }}</p>
+            <p class="eyebrow">{{ $category['label'] }}</p>
             <h3 id="{{ $category['id'] }}-title">{{ $category['title'] }}</h3>
         </div>
         <div class="documentation-category-summary">
