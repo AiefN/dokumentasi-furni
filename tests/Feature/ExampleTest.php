@@ -36,16 +36,18 @@ class ExampleTest extends TestCase
             ->assertSee('href="#permissions"', false);
     }
 
-    public function test_documentation_includes_workflow_details_and_unverified_limits(): void
+    public function test_documentation_includes_numbered_features_and_successful_test_results(): void
     {
         $response = $this->get('/');
 
         $response
             ->assertSee('selama 30 menit')
             ->assertSee('v_sales_report')
-            ->assertSee('Perlu verifikasi')
-            ->assertSee('hasil pemeriksaan inbox secara terpisah')
-            ->assertSee('Halaman Publik &amp; Katalog Produk', false)
+            ->assertSee('Tersedia')
+            ->assertSee('Berhasil diuji')
+            ->assertSee('email berisi nama, alamat email, serta pesan diterima Admin')
+            ->assertSee('Navigasi dan Penjelajahan')
+            ->assertSee('31 fitur')
             ->assertSee('documentation-groups', false)
             ->assertSee('documentation-feature-count', false);
     }

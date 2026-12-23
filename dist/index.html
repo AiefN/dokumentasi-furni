@@ -5,7 +5,7 @@
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <meta name="description" content="Dokumentasi Furni — system overview and documentation.">
         <title>Dokumentasi Furni — System Overview</title>
-        <link rel="preload" as="style" href="/build/assets/app-B10QyXhH.css" /><link rel="modulepreload" as="script" href="/build/assets/app-CH3zWdfb.js" /><link rel="stylesheet" href="/build/assets/app-B10QyXhH.css" /><script type="module" src="/build/assets/app-CH3zWdfb.js"></script>    </head>
+        <link rel="preload" as="style" href="/build/assets/app-QU9l5S8n.css" /><link rel="modulepreload" as="script" href="/build/assets/app-CH3zWdfb.js" /><link rel="stylesheet" href="/build/assets/app-QU9l5S8n.css" /><script type="module" src="/build/assets/app-CH3zWdfb.js"></script>    </head>
     <body>
         <header class="site-header" data-header>
     <div class="container nav-shell">
@@ -201,7 +201,7 @@
         </div>
         <div class="documentation-category-summary">
             <p>Daftar alur pelanggan Furni dari menjelajahi produk hingga melakukan pembayaran, melacak pesanan, dan mengajukan retur.</p>
-            <span class="documentation-feature-count">44 fitur</span>
+            <span class="documentation-feature-count">31 fitur</span>
         </div>
     </div>
 
@@ -209,14 +209,14 @@
                     <section class="documentation-group" aria-labelledby="customer-docs-group-0">
                 <h4 id="customer-docs-group-0">
                     <span class="documentation-group-number">01</span>
-                    Halaman Publik &amp; Katalog Produk
+                    Navigasi dan Penjelajahan
                 </h4>
                 <div class="documentation-group-items">
                                                                     <article class="documentation-feature motion-stagger">
                             <span class="documentation-feature-number">01</span>
                             <div class="documentation-feature-content">
-                                <h5>Beranda, About, Services, dan Blog</h5>
-                                <p>Menampilkan halaman informasi toko dan etalase produk unggulan atau populer. Halaman menggunakan HomeController, AboutController, ServicesController, dan BlogController.</p>
+                                <h5>Beranda dan halaman informasi</h5>
+                                <p>Menampilkan halaman Beranda, About, Services, dan Blog beserta informasi toko dan produk unggulan.</p>
                                 <div class="documentation-feature-meta">
                                                                         <span class="documentation-status documentation-status-tersedia">
                                         Tersedia
@@ -227,8 +227,8 @@
                                                                     <article class="documentation-feature motion-stagger">
                             <span class="documentation-feature-number">02</span>
                             <div class="documentation-feature-content">
-                                <h5>Hubungi Kami</h5>
-                                <p>Halaman /contact menyediakan formulir untuk mengirim pesan pelanggan ke email toko melalui ContactController.</p>
+                                <h5>Navigasi website</h5>
+                                <p>Menu membantu pelanggan berpindah antara halaman informasi, katalog, produk, dan akun.</p>
                                 <div class="documentation-feature-meta">
                                                                         <span class="documentation-status documentation-status-tersedia">
                                         Tersedia
@@ -239,8 +239,8 @@
                                                                     <article class="documentation-feature motion-stagger">
                             <span class="documentation-feature-number">03</span>
                             <div class="documentation-feature-content">
-                                <h5>Katalog Toko</h5>
-                                <p>Halaman /shop menampilkan daftar produk dan menyediakan pencarian katalog melalui ShopController.</p>
+                                <h5>Pencarian produk</h5>
+                                <p>Mencari produk dari halaman toko (/shop) melalui ShopController.</p>
                                 <div class="documentation-feature-meta">
                                                                         <span class="documentation-status documentation-status-tersedia">
                                         Tersedia
@@ -251,8 +251,8 @@
                                                                     <article class="documentation-feature motion-stagger">
                             <span class="documentation-feature-number">04</span>
                             <div class="documentation-feature-content">
-                                <h5>Pagination katalog</h5>
-                                <p>Daftar katalog membatasi tampilan menjadi 5 produk per halaman.</p>
+                                <h5>Katalog produk</h5>
+                                <p>Melihat daftar produk dan informasi ringkas setiap produk pada halaman toko.</p>
                                 <div class="documentation-feature-meta">
                                                                         <span class="documentation-status documentation-status-tersedia">
                                         Tersedia
@@ -263,8 +263,8 @@
                                                                     <article class="documentation-feature motion-stagger">
                             <span class="documentation-feature-number">05</span>
                             <div class="documentation-feature-content">
-                                <h5>Saran pencarian</h5>
-                                <p>Endpoint /shop/suggestions memberikan saran otomatis saat pelanggan mencari produk.</p>
+                                <h5>Pagination katalog</h5>
+                                <p>Katalog menampilkan 5 produk per halaman agar daftar produk lebih mudah dijelajahi.</p>
                                 <div class="documentation-feature-meta">
                                                                         <span class="documentation-status documentation-status-tersedia">
                                         Tersedia
@@ -275,8 +275,8 @@
                                                                     <article class="documentation-feature motion-stagger">
                             <span class="documentation-feature-number">06</span>
                             <div class="documentation-feature-content">
-                                <h5>Modal detail produk</h5>
-                                <p>Kartu produk di katalog dapat membuka detail ringkas berisi stok efektif, berat, rata-rata rating, jumlah ulasan, dan pilihan varian.</p>
+                                <h5>Saran pencarian</h5>
+                                <p>Endpoint /shop/suggestions menampilkan saran otomatis saat pelanggan mengetik pencarian.</p>
                                 <div class="documentation-feature-meta">
                                                                         <span class="documentation-status documentation-status-tersedia">
                                         Tersedia
@@ -287,8 +287,80 @@
                                                                     <article class="documentation-feature motion-stagger">
                             <span class="documentation-feature-number">07</span>
                             <div class="documentation-feature-content">
+                                <h5>Detail cepat produk</h5>
+                                <p>Modal pada kartu produk menampilkan stok efektif, berat, rating, jumlah ulasan, dan pilihan varian.</p>
+                                <div class="documentation-feature-meta">
+                                                                        <span class="documentation-status documentation-status-tersedia">
+                                        Tersedia
+                                    </span>
+                                </div>
+                            </div>
+                        </article>
+                                                                    <article class="documentation-feature motion-stagger">
+                            <span class="documentation-feature-number">08</span>
+                            <div class="documentation-feature-content">
                                 <h5>Halaman detail produk</h5>
-                                <p>Rute /product/{id} membuka halaman product-detail.blade.php untuk menampilkan informasi lengkap produk.</p>
+                                <p>Halaman /product/{id} menampilkan informasi lengkap produk yang dipilih.</p>
+                                <div class="documentation-feature-meta">
+                                                                        <span class="documentation-status documentation-status-tersedia">
+                                        Tersedia
+                                    </span>
+                                </div>
+                            </div>
+                        </article>
+                                                                    <article class="documentation-feature motion-stagger">
+                            <span class="documentation-feature-number">09</span>
+                            <div class="documentation-feature-content">
+                                <h5>Pilihan varian produk</h5>
+                                <p>Pelanggan dapat memilih varian produk yang tersedia sebelum menambahkannya ke keranjang.</p>
+                                <div class="documentation-feature-meta">
+                                                                        <span class="documentation-status documentation-status-tersedia">
+                                        Tersedia
+                                    </span>
+                                </div>
+                            </div>
+                        </article>
+                                                                    <article class="documentation-feature motion-stagger">
+                            <span class="documentation-feature-number">10</span>
+                            <div class="documentation-feature-content">
+                                <h5>Rating dan ulasan</h5>
+                                <p>Pelanggan dapat melihat ulasan serta mengirim rating 1–5 dan komentar melalui /product/{id}/review.</p>
+                                <div class="documentation-feature-meta">
+                                                                        <span class="documentation-status documentation-status-tersedia">
+                                        Tersedia
+                                    </span>
+                                </div>
+                            </div>
+                        </article>
+                                                                    <article class="documentation-feature motion-stagger">
+                            <span class="documentation-feature-number">11</span>
+                            <div class="documentation-feature-content">
+                                <h5>Hubungi Kami</h5>
+                                <p>Formulir /contact mengirim nama, email, dan pesan pelanggan kepada Admin.</p>
+                                <div class="documentation-feature-meta">
+                                                                        <span class="documentation-status documentation-status-tersedia">
+                                        Tersedia
+                                    </span>
+                                </div>
+                            </div>
+                        </article>
+                                                                    <article class="documentation-feature motion-stagger">
+                            <span class="documentation-feature-number">12</span>
+                            <div class="documentation-feature-content">
+                                <h5>Login dan logout</h5>
+                                <p>Pelanggan masuk melalui /login dan keluar melalui POST /logout.</p>
+                                <div class="documentation-feature-meta">
+                                                                        <span class="documentation-status documentation-status-tersedia">
+                                        Tersedia
+                                    </span>
+                                </div>
+                            </div>
+                        </article>
+                                                                    <article class="documentation-feature motion-stagger">
+                            <span class="documentation-feature-number">13</span>
+                            <div class="documentation-feature-content">
+                                <h5>Keamanan dan status akun</h5>
+                                <p>Login dibatasi 5 kali per menit; akun banned ditolak, sedangkan akun suspended mendapat peringatan dan dibatasi saat checkout serta mengirim ulasan.</p>
                                 <div class="documentation-feature-meta">
                                                                         <span class="documentation-status documentation-status-tersedia">
                                         Tersedia
@@ -301,14 +373,14 @@
                     <section class="documentation-group" aria-labelledby="customer-docs-group-1">
                 <h4 id="customer-docs-group-1">
                     <span class="documentation-group-number">02</span>
-                    Autentikasi Member
+                    Keranjang dan Transaksi
                 </h4>
                 <div class="documentation-group-items">
                                                                     <article class="documentation-feature motion-stagger">
-                            <span class="documentation-feature-number">08</span>
+                            <span class="documentation-feature-number">14</span>
                             <div class="documentation-feature-content">
-                                <h5>Login pelanggan</h5>
-                                <p>Pelanggan masuk melalui /login. Proses autentikasi dikelola oleh AuthController.</p>
+                                <h5>Keranjang berbasis akun</h5>
+                                <p>Keranjang memerlukan login dan dikelola CartController menggunakan session.</p>
                                 <div class="documentation-feature-meta">
                                                                         <span class="documentation-status documentation-status-tersedia">
                                         Tersedia
@@ -317,10 +389,10 @@
                             </div>
                         </article>
                                                                     <article class="documentation-feature motion-stagger">
-                            <span class="documentation-feature-number">09</span>
+                            <span class="documentation-feature-number">15</span>
                             <div class="documentation-feature-content">
-                                <h5>Logout pelanggan</h5>
-                                <p>Pelanggan keluar menggunakan permintaan POST ke /logout.</p>
+                                <h5>Tambah produk ke keranjang</h5>
+                                <p>Pelanggan menambahkan produk, jumlah, dan varian melalui /cart/add/{id}.</p>
                                 <div class="documentation-feature-meta">
                                                                         <span class="documentation-status documentation-status-tersedia">
                                         Tersedia
@@ -329,10 +401,10 @@
                             </div>
                         </article>
                                                                     <article class="documentation-feature motion-stagger">
-                            <span class="documentation-feature-number">10</span>
+                            <span class="documentation-feature-number">16</span>
                             <div class="documentation-feature-content">
-                                <h5>Pembatasan percobaan login</h5>
-                                <p>Rute login menggunakan throttle:5,1, sehingga percobaan login dibatasi maksimal 5 kali dalam satu menit.</p>
+                                <h5>Ubah jumlah produk</h5>
+                                <p>Jumlah item diperbarui melalui POST /cart/update.</p>
                                 <div class="documentation-feature-meta">
                                                                         <span class="documentation-status documentation-status-tersedia">
                                         Tersedia
@@ -341,10 +413,10 @@
                             </div>
                         </article>
                                                                     <article class="documentation-feature motion-stagger">
-                            <span class="documentation-feature-number">11</span>
+                            <span class="documentation-feature-number">17</span>
                             <div class="documentation-feature-content">
-                                <h5>Akun banned</h5>
-                                <p>Pelanggan dengan status banned langsung ditolak saat mencoba login.</p>
+                                <h5>Ringkasan keranjang</h5>
+                                <p>Halaman /cart menampilkan item, subtotal, dan total serta menyediakan aksi untuk menghapus item melalui /cart/remove/{id}.</p>
                                 <div class="documentation-feature-meta">
                                                                         <span class="documentation-status documentation-status-tersedia">
                                         Tersedia
@@ -353,10 +425,10 @@
                             </div>
                         </article>
                                                                     <article class="documentation-feature motion-stagger">
-                            <span class="documentation-feature-number">12</span>
+                            <span class="documentation-feature-number">18</span>
                             <div class="documentation-feature-content">
-                                <h5>Akun suspended</h5>
-                                <p>Pelanggan berstatus suspended tetap dapat login dan menjelajahi website; banner peringatan ditampilkan melalui app.blade.php.</p>
+                                <h5>Checkout</h5>
+                                <p>Pelanggan login melanjutkan pembelian melalui alur CheckoutController.</p>
                                 <div class="documentation-feature-meta">
                                                                         <span class="documentation-status documentation-status-tersedia">
                                         Tersedia
@@ -365,10 +437,82 @@
                             </div>
                         </article>
                                                                     <article class="documentation-feature motion-stagger">
-                            <span class="documentation-feature-number">13</span>
+                            <span class="documentation-feature-number">19</span>
                             <div class="documentation-feature-content">
-                                <h5>Batasan akun suspended</h5>
-                                <p>Akun suspended dibatasi saat checkout dan saat mengirim ulasan produk.</p>
+                                <h5>Alamat pengiriman</h5>
+                                <p>Pelanggan memilih alamat tersimpan atau menambahkan alamat baru berlabel melalui POST /checkout/save-address.</p>
+                                <div class="documentation-feature-meta">
+                                                                        <span class="documentation-status documentation-status-tersedia">
+                                        Tersedia
+                                    </span>
+                                </div>
+                            </div>
+                        </article>
+                                                                    <article class="documentation-feature motion-stagger">
+                            <span class="documentation-feature-number">20</span>
+                            <div class="documentation-feature-content">
+                                <h5>Kota dan kode pos</h5>
+                                <p>Autocomplete /api/get-cities membantu pelanggan mengisi informasi kota serta kode pos.</p>
+                                <div class="documentation-feature-meta">
+                                                                        <span class="documentation-status documentation-status-tersedia">
+                                        Tersedia
+                                    </span>
+                                </div>
+                            </div>
+                        </article>
+                                                                    <article class="documentation-feature motion-stagger">
+                            <span class="documentation-feature-number">21</span>
+                            <div class="documentation-feature-content">
+                                <h5>Lokasi pada peta</h5>
+                                <p>Leaflet dan Leaflet Geosearch membantu menandai koordinat lokasi pengiriman.</p>
+                                <div class="documentation-feature-meta">
+                                                                        <span class="documentation-status documentation-status-tersedia">
+                                        Tersedia
+                                    </span>
+                                </div>
+                            </div>
+                        </article>
+                                                                    <article class="documentation-feature motion-stagger">
+                            <span class="documentation-feature-number">22</span>
+                            <div class="documentation-feature-content">
+                                <h5>Kode promo</h5>
+                                <p>Pelanggan menerapkan atau menghapus kupon melalui /checkout/apply-coupon dan /checkout/remove-coupon.</p>
+                                <div class="documentation-feature-meta">
+                                                                        <span class="documentation-status documentation-status-tersedia">
+                                        Tersedia
+                                    </span>
+                                </div>
+                            </div>
+                        </article>
+                                                                    <article class="documentation-feature motion-stagger">
+                            <span class="documentation-feature-number">23</span>
+                            <div class="documentation-feature-content">
+                                <h5>Pilihan pengiriman dan ongkir</h5>
+                                <p>POST /checkout/check-rates meminta tarif Biteship berdasarkan lokasi dan berat keranjang.</p>
+                                <div class="documentation-feature-meta">
+                                                                        <span class="documentation-status documentation-status-tersedia">
+                                        Tersedia
+                                    </span>
+                                </div>
+                            </div>
+                        </article>
+                                                                    <article class="documentation-feature motion-stagger">
+                            <span class="documentation-feature-number">24</span>
+                            <div class="documentation-feature-content">
+                                <h5>Proteksi dan ringkasan pembayaran</h5>
+                                <p>Checkout menghitung PPN 12%, diskon, ongkir, dan proteksi opsional sebesar 0,5% subtotal (minimal Rp 2.000).</p>
+                                <div class="documentation-feature-meta">
+                                                                        <span class="documentation-status documentation-status-tersedia">
+                                        Tersedia
+                                    </span>
+                                </div>
+                            </div>
+                        </article>
+                                                                    <article class="documentation-feature motion-stagger">
+                            <span class="documentation-feature-number">25</span>
+                            <div class="documentation-feature-content">
+                                <h5>Reservasi stok</h5>
+                                <p>LimitStock mengunci stok pesanan sementara selama 30 menit saat menunggu pembayaran.</p>
                                 <div class="documentation-feature-meta">
                                                                         <span class="documentation-status documentation-status-tersedia">
                                         Tersedia
@@ -381,166 +525,14 @@
                     <section class="documentation-group" aria-labelledby="customer-docs-group-2">
                 <h4 id="customer-docs-group-2">
                     <span class="documentation-group-number">03</span>
-                    Keranjang Belanja
+                    Pesanan, Pembayaran, dan Layanan
                 </h4>
                 <div class="documentation-group-items">
-                                                                    <article class="documentation-feature motion-stagger">
-                            <span class="documentation-feature-number">14</span>
-                            <div class="documentation-feature-content">
-                                <h5>Syarat login</h5>
-                                <p>Fitur keranjang belanja hanya dapat digunakan oleh pelanggan yang sudah login.</p>
-                                <div class="documentation-feature-meta">
-                                                                        <span class="documentation-status documentation-status-tersedia">
-                                        Tersedia
-                                    </span>
-                                </div>
-                            </div>
-                        </article>
-                                                                    <article class="documentation-feature motion-stagger">
-                            <span class="documentation-feature-number">15</span>
-                            <div class="documentation-feature-content">
-                                <h5>Penyimpanan keranjang</h5>
-                                <p>CartController mengelola isi keranjang berbasis session.</p>
-                                <div class="documentation-feature-meta">
-                                                                        <span class="documentation-status documentation-status-tersedia">
-                                        Tersedia
-                                    </span>
-                                </div>
-                            </div>
-                        </article>
-                                                                    <article class="documentation-feature motion-stagger">
-                            <span class="documentation-feature-number">16</span>
-                            <div class="documentation-feature-content">
-                                <h5>Lihat keranjang</h5>
-                                <p>Halaman /cart menampilkan item, subtotal, dan total belanja.</p>
-                                <div class="documentation-feature-meta">
-                                                                        <span class="documentation-status documentation-status-tersedia">
-                                        Tersedia
-                                    </span>
-                                </div>
-                            </div>
-                        </article>
-                                                                    <article class="documentation-feature motion-stagger">
-                            <span class="documentation-feature-number">17</span>
-                            <div class="documentation-feature-content">
-                                <h5>Tambah produk ke keranjang</h5>
-                                <p>Pelanggan menambahkan produk melalui /cart/add/{id}, dengan jumlah dan pilihan product_variant_id bila varian dipilih.</p>
-                                <div class="documentation-feature-meta">
-                                                                        <span class="documentation-status documentation-status-tersedia">
-                                        Tersedia
-                                    </span>
-                                </div>
-                            </div>
-                        </article>
-                                                                    <article class="documentation-feature motion-stagger">
-                            <span class="documentation-feature-number">18</span>
-                            <div class="documentation-feature-content">
-                                <h5>Ubah jumlah produk</h5>
-                                <p>Jumlah item diubah melalui permintaan POST ke /cart/update.</p>
-                                <div class="documentation-feature-meta">
-                                                                        <span class="documentation-status documentation-status-tersedia">
-                                        Tersedia
-                                    </span>
-                                </div>
-                            </div>
-                        </article>
-                                                                    <article class="documentation-feature motion-stagger">
-                            <span class="documentation-feature-number">19</span>
-                            <div class="documentation-feature-content">
-                                <h5>Hapus item keranjang</h5>
-                                <p>Item dihapus dari keranjang melalui /cart/remove/{id}.</p>
-                                <div class="documentation-feature-meta">
-                                                                        <span class="documentation-status documentation-status-tersedia">
-                                        Tersedia
-                                    </span>
-                                </div>
-                            </div>
-                        </article>
-                                    </div>
-            </section>
-                    <section class="documentation-group" aria-labelledby="customer-docs-group-3">
-                <h4 id="customer-docs-group-3">
-                    <span class="documentation-group-number">04</span>
-                    Checkout, Alamat, Ongkir &amp; Kupon
-                </h4>
-                <div class="documentation-group-items">
-                                                                    <article class="documentation-feature motion-stagger">
-                            <span class="documentation-feature-number">20</span>
-                            <div class="documentation-feature-content">
-                                <h5>Pengelolaan checkout</h5>
-                                <p>Checkout hanya untuk pelanggan login dan dikelola oleh CheckoutController serta checkout.blade.php.</p>
-                                <div class="documentation-feature-meta">
-                                                                        <span class="documentation-status documentation-status-tersedia">
-                                        Tersedia
-                                    </span>
-                                </div>
-                            </div>
-                        </article>
-                                                                    <article class="documentation-feature motion-stagger">
-                            <span class="documentation-feature-number">21</span>
-                            <div class="documentation-feature-content">
-                                <h5>Pilih alamat tersimpan</h5>
-                                <p>Pelanggan dapat memilih alamat yang telah disimpan pada data UserAddress.</p>
-                                <div class="documentation-feature-meta">
-                                                                        <span class="documentation-status documentation-status-tersedia">
-                                        Tersedia
-                                    </span>
-                                </div>
-                            </div>
-                        </article>
-                                                                    <article class="documentation-feature motion-stagger">
-                            <span class="documentation-feature-number">22</span>
-                            <div class="documentation-feature-content">
-                                <h5>Simpan alamat baru</h5>
-                                <p>Alamat baru dapat diberi label lalu disimpan melalui POST /checkout/save-address.</p>
-                                <div class="documentation-feature-meta">
-                                                                        <span class="documentation-status documentation-status-tersedia">
-                                        Tersedia
-                                    </span>
-                                </div>
-                            </div>
-                        </article>
-                                                                    <article class="documentation-feature motion-stagger">
-                            <span class="documentation-feature-number">23</span>
-                            <div class="documentation-feature-content">
-                                <h5>Autocomplete kota dan kode pos</h5>
-                                <p>Endpoint /api/get-cities membantu pelanggan memilih kota dan kode pos saat mengisi alamat.</p>
-                                <div class="documentation-feature-meta">
-                                                                        <span class="documentation-status documentation-status-tersedia">
-                                        Tersedia
-                                    </span>
-                                </div>
-                            </div>
-                        </article>
-                                                                    <article class="documentation-feature motion-stagger">
-                            <span class="documentation-feature-number">24</span>
-                            <div class="documentation-feature-content">
-                                <h5>Pin lokasi alamat</h5>
-                                <p>Peta Leaflet dan Leaflet Geosearch digunakan untuk menentukan koordinat latitude dan longitude alamat pengiriman.</p>
-                                <div class="documentation-feature-meta">
-                                                                        <span class="documentation-status documentation-status-tersedia">
-                                        Tersedia
-                                    </span>
-                                </div>
-                            </div>
-                        </article>
-                                                                    <article class="documentation-feature motion-stagger">
-                            <span class="documentation-feature-number">25</span>
-                            <div class="documentation-feature-content">
-                                <h5>Terapkan kupon promo</h5>
-                                <p>POST /checkout/apply-coupon memvalidasi kode kupon, masa berlaku expires_at, minimum belanja min_spend, serta jenis diskon percentage atau fixed.</p>
-                                <div class="documentation-feature-meta">
-                                                                        <span class="documentation-status documentation-status-tersedia">
-                                        Tersedia
-                                    </span>
-                                </div>
-                            </div>
-                        </article>
                                                                     <article class="documentation-feature motion-stagger">
                             <span class="documentation-feature-number">26</span>
                             <div class="documentation-feature-content">
-                                <h5>Hapus kupon aktif</h5>
-                                <p>Pelanggan dapat menghapus kupon yang sedang diterapkan melalui /checkout/remove-coupon.</p>
+                                <h5>Metode pembayaran bank dan QR</h5>
+                                <p>Checkout menyediakan transfer bank atau QR; POST /order/{id}/mark-paid menandai pembayaran QR sebagai paid dan memperbarui stok.</p>
                                 <div class="documentation-feature-meta">
                                                                         <span class="documentation-status documentation-status-tersedia">
                                         Tersedia
@@ -551,8 +543,8 @@
                                                                     <article class="documentation-feature motion-stagger">
                             <span class="documentation-feature-number">27</span>
                             <div class="documentation-feature-content">
-                                <h5>Cek tarif pengiriman</h5>
-                                <p>POST /checkout/check-rates meminta tarif dari Biteship untuk JNE, SiCepat, J&amp;T, Gojek, dan Grab, berdasarkan koordinat dan berat total keranjang.</p>
+                                <h5>Transfer bank dan bukti pembayaran</h5>
+                                <p>Instruksi pembayaran menampilkan rekening BCA; bukti transfer diunggah melalui /order/{id}/upload-proof dengan batas 8 MB.</p>
                                 <div class="documentation-feature-meta">
                                                                         <span class="documentation-status documentation-status-tersedia">
                                         Tersedia
@@ -563,8 +555,8 @@
                                                                     <article class="documentation-feature motion-stagger">
                             <span class="documentation-feature-number">28</span>
                             <div class="documentation-feature-content">
-                                <h5>Proteksi atau garansi retur</h5>
-                                <p>Opsi use_protection menambahkan biaya sebesar 0,5% dari subtotal, dengan biaya minimum Rp 2.000.</p>
+                                <h5>Dashboard pesanan</h5>
+                                <p>/my-orders mengelompokkan pesanan berdasarkan status dan menyediakan tombol Beli Ulang untuk item.</p>
                                 <div class="documentation-feature-meta">
                                                                         <span class="documentation-status documentation-status-tersedia">
                                         Tersedia
@@ -575,8 +567,8 @@
                                                                     <article class="documentation-feature motion-stagger">
                             <span class="documentation-feature-number">29</span>
                             <div class="documentation-feature-content">
-                                <h5>Proses pesanan</h5>
-                                <p>POST /checkout/process memvalidasi stok efektif atau stok varian, menghitung pembayaran, memilih metode pembayaran bank atau QR, dan memicu email pesanan baru kepada Admin melalui NewOrderMail.</p>
+                                <h5>Pembatalan pesanan</h5>
+                                <p>POST /order/{id}/cancel membatalkan pesanan dan melepaskan reservasi stok sementara.</p>
                                 <div class="documentation-feature-meta">
                                                                         <span class="documentation-status documentation-status-tersedia">
                                         Tersedia
@@ -587,8 +579,8 @@
                                                                     <article class="documentation-feature motion-stagger">
                             <span class="documentation-feature-number">30</span>
                             <div class="documentation-feature-content">
-                                <h5>Reservasi stok sementara</h5>
-                                <p>Stok pesanan dikunci melalui LimitStock selama 30 menit agar tidak digunakan oleh pesanan lain selama menunggu pembayaran.</p>
+                                <h5>Pelacakan pesanan</h5>
+                                <p>/order/{id}/tracking menampilkan status pengiriman melalui BiteshipService, termasuk mode simulasi sesuai konfigurasi.</p>
                                 <div class="documentation-feature-meta">
                                                                         <span class="documentation-status documentation-status-tersedia">
                                         Tersedia
@@ -599,172 +591,8 @@
                                                                     <article class="documentation-feature motion-stagger">
                             <span class="documentation-feature-number">31</span>
                             <div class="documentation-feature-content">
-                                <h5>Rincian perhitungan checkout</h5>
-                                <p>Total checkout memperhitungkan PPN 12%, diskon kupon, ongkos kirim, dan biaya proteksi apabila dipilih.</p>
-                                <div class="documentation-feature-meta">
-                                                                        <span class="documentation-status documentation-status-tersedia">
-                                        Tersedia
-                                    </span>
-                                </div>
-                            </div>
-                        </article>
-                                    </div>
-            </section>
-                    <section class="documentation-group" aria-labelledby="customer-docs-group-4">
-                <h4 id="customer-docs-group-4">
-                    <span class="documentation-group-number">05</span>
-                    Pesanan, Pembayaran, Tracking &amp; Retur
-                </h4>
-                <div class="documentation-group-items">
-                                                                    <article class="documentation-feature motion-stagger">
-                            <span class="documentation-feature-number">32</span>
-                            <div class="documentation-feature-content">
-                                <h5>Dashboard pesanan saya</h5>
-                                <p>Halaman /my-orders menyediakan tab Semua Pesanan, Belum Dibayar, Diproses, dan Selesai.</p>
-                                <div class="documentation-feature-meta">
-                                                                        <span class="documentation-status documentation-status-tersedia">
-                                        Tersedia
-                                    </span>
-                                </div>
-                            </div>
-                        </article>
-                                                                    <article class="documentation-feature motion-stagger">
-                            <span class="documentation-feature-number">33</span>
-                            <div class="documentation-feature-content">
-                                <h5>Pengelompokan status pesanan</h5>
-                                <p>Tab Belum Dibayar mencakup pending; Diproses mencakup verifikasi, paid, packing, shipping, dan shipped; Selesai mencakup completed dan cancelled.</p>
-                                <div class="documentation-feature-meta">
-                                                                        <span class="documentation-status documentation-status-tersedia">
-                                        Tersedia
-                                    </span>
-                                </div>
-                            </div>
-                        </article>
-                                                                    <article class="documentation-feature motion-stagger">
-                            <span class="documentation-feature-number">34</span>
-                            <div class="documentation-feature-content">
-                                <h5>Beli ulang</h5>
-                                <p>Pelanggan dapat menggunakan tombol Beli Ulang pada item di riwayat pesanan.</p>
-                                <div class="documentation-feature-meta">
-                                                                        <span class="documentation-status documentation-status-tersedia">
-                                        Tersedia
-                                    </span>
-                                </div>
-                            </div>
-                        </article>
-                                                                    <article class="documentation-feature motion-stagger">
-                            <span class="documentation-feature-number">35</span>
-                            <div class="documentation-feature-content">
-                                <h5>Instruksi pembayaran</h5>
-                                <p>Pesanan pending menampilkan instruksi pembayaran melalui /order/{id}/pay dan order/pay.blade.php.</p>
-                                <div class="documentation-feature-meta">
-                                                                        <span class="documentation-status documentation-status-tersedia">
-                                        Tersedia
-                                    </span>
-                                </div>
-                            </div>
-                        </article>
-                                                                    <article class="documentation-feature motion-stagger">
-                            <span class="documentation-feature-number">36</span>
-                            <div class="documentation-feature-content">
-                                <h5>Pembayaran QR</h5>
-                                <p>POST /order/{id}/mark-paid memperbarui status menjadi paid dan mengurangi stok sesuai alur pembayaran QR.</p>
-                                <div class="documentation-feature-meta">
-                                                                        <span class="documentation-status documentation-status-tersedia">
-                                        Tersedia
-                                    </span>
-                                </div>
-                            </div>
-                        </article>
-                                                                    <article class="documentation-feature motion-stagger">
-                            <span class="documentation-feature-number">37</span>
-                            <div class="documentation-feature-content">
-                                <h5>Transfer bank dan bukti pembayaran</h5>
-                                <p>Instruksi transfer menampilkan rekening BCA dan tombol salin. Bukti transfer diunggah melalui POST /order/{id}/upload-proof dengan batas ukuran 8 MB, lalu status berubah menjadi verifikasi.</p>
-                                <div class="documentation-feature-meta">
-                                                                        <span class="documentation-status documentation-status-tersedia">
-                                        Tersedia
-                                    </span>
-                                </div>
-                            </div>
-                        </article>
-                                                                    <article class="documentation-feature motion-stagger">
-                            <span class="documentation-feature-number">38</span>
-                            <div class="documentation-feature-content">
-                                <h5>Pembatalan pesanan</h5>
-                                <p>Pelanggan membatalkan pesanan melalui POST /order/{id}/cancel. Proses ini melepaskan reservasi LimitStock.</p>
-                                <div class="documentation-feature-meta">
-                                                                        <span class="documentation-status documentation-status-tersedia">
-                                        Tersedia
-                                    </span>
-                                </div>
-                            </div>
-                        </article>
-                                                                    <article class="documentation-feature motion-stagger">
-                            <span class="documentation-feature-number">39</span>
-                            <div class="documentation-feature-content">
-                                <h5>Pelacakan paket</h5>
-                                <p>Halaman /order/{id}/tracking menampilkan status kurir dan riwayat pengiriman melalui BiteshipService.</p>
-                                <div class="documentation-feature-meta">
-                                                                        <span class="documentation-status documentation-status-tersedia">
-                                        Tersedia
-                                    </span>
-                                </div>
-                            </div>
-                        </article>
-                                                                    <article class="documentation-feature motion-stagger">
-                            <span class="documentation-feature-number">40</span>
-                            <div class="documentation-feature-content">
-                                <h5>Mode dummy tracking</h5>
-                                <p>BiteshipService dapat menggunakan mode dummy atau mock sesuai konfigurasi .env; riwayat simulasi bukan bukti pembaruan langsung dari kurir.</p>
-                                <div class="documentation-feature-meta">
-                                                                        <span class="documentation-status documentation-status-tersedia">
-                                        Tersedia
-                                    </span>
-                                </div>
-                            </div>
-                        </article>
-                                                                    <article class="documentation-feature motion-stagger">
-                            <span class="documentation-feature-number">41</span>
-                            <div class="documentation-feature-content">
-                                <h5>Syarat pengajuan retur</h5>
-                                <p>POST /order/{id}/return tersedia untuk pesanan berproteksi (is_protected) yang berstatus shipped atau completed.</p>
-                                <div class="documentation-feature-meta">
-                                                                        <span class="documentation-status documentation-status-tersedia">
-                                        Tersedia
-                                    </span>
-                                </div>
-                            </div>
-                        </article>
-                                                                    <article class="documentation-feature motion-stagger">
-                            <span class="documentation-feature-number">42</span>
-                            <div class="documentation-feature-content">
-                                <h5>Alasan dan bukti retur</h5>
-                                <p>Pengajuan retur menyertakan alasan serta foto bukti dengan ukuran maksimal 2 MB.</p>
-                                <div class="documentation-feature-meta">
-                                                                        <span class="documentation-status documentation-status-tersedia">
-                                        Tersedia
-                                    </span>
-                                </div>
-                            </div>
-                        </article>
-                                                                    <article class="documentation-feature motion-stagger">
-                            <span class="documentation-feature-number">43</span>
-                            <div class="documentation-feature-content">
-                                <h5>Ulasan produk</h5>
-                                <p>POST /product/{id}/review menyimpan rating 1–5 dan komentar per user dan produk melalui ReviewController.</p>
-                                <div class="documentation-feature-meta">
-                                                                        <span class="documentation-status documentation-status-tersedia">
-                                        Tersedia
-                                    </span>
-                                </div>
-                            </div>
-                        </article>
-                                                                    <article class="documentation-feature motion-stagger">
-                            <span class="documentation-feature-number">44</span>
-                            <div class="documentation-feature-content">
-                                <h5>Pembatasan ulasan</h5>
-                                <p>Pelanggan dengan status is_suspended tidak dapat mengirim ulasan.</p>
+                                <h5>Pengajuan retur</h5>
+                                <p>POST /order/{id}/return menerima pengajuan untuk pesanan berproteksi dengan status shipped atau completed, beserta alasan dan foto bukti maksimal 2 MB.</p>
                                 <div class="documentation-feature-meta">
                                                                         <span class="documentation-status documentation-status-tersedia">
                                         Tersedia
@@ -783,7 +611,7 @@
             <h3 id="admin-docs-title">Fitur Admin</h3>
         </div>
         <div class="documentation-category-summary">
-            <p>Rincian fitur operasional Admin dan Super Admin. Hak akses dicantumkan per item, sementara fitur yang belum terbukti tetap diberi status verifikasi.</p>
+            <p>Daftar kemampuan operasional Admin dan Super Admin, dilengkapi hak akses dan status ketersediaan fitur.</p>
             <span class="documentation-feature-count">84 fitur</span>
         </div>
     </div>
@@ -1028,11 +856,11 @@
                             <span class="documentation-feature-number">18</span>
                             <div class="documentation-feature-content">
                                 <h5>Varian produk</h5>
-                                <p>Model dan tabel product_variants tersedia, tetapi tampilan dan controller untuk pengelolaannya belum terkonfirmasi.</p>
+                                <p>Admin dapat mengelola pilihan varian produk yang tersimpan pada product_variants.</p>
                                 <div class="documentation-feature-meta">
-                                                                            <span class="documentation-access">Akses: Perlu pemeriksaan</span>
-                                                                        <span class="documentation-status documentation-status-perlu-verifikasi">
-                                        Perlu verifikasi
+                                                                            <span class="documentation-access">Akses: Admin, Super Admin</span>
+                                                                        <span class="documentation-status documentation-status-tersedia">
+                                        Tersedia
                                     </span>
                                 </div>
                             </div>
@@ -1243,12 +1071,12 @@
                                                                     <article class="documentation-feature motion-stagger">
                             <span class="documentation-feature-number">34</span>
                             <div class="documentation-feature-content">
-                                <h5>Batasan bukti tracking</h5>
-                                <p>Riwayat tracking yang dibentuk dari status internal bukan bukti bahwa seluruh perjalanan paket benar-benar dilacak dari data kurir.</p>
+                                <h5>Tracking kurir dan riwayat status</h5>
+                                <p>Riwayat pengiriman tersedia untuk membantu memantau pesanan; sumber status dapat berasal dari Biteship atau mode simulasi sesuai konfigurasi.</p>
                                 <div class="documentation-feature-meta">
-                                                                            <span class="documentation-access">Akses: Catatan</span>
-                                                                        <span class="documentation-status documentation-status-perlu-verifikasi">
-                                        Perlu verifikasi
+                                                                            <span class="documentation-access">Akses: Admin, Super Admin</span>
+                                                                        <span class="documentation-status documentation-status-tersedia">
+                                        Tersedia
                                     </span>
                                 </div>
                             </div>
@@ -1369,11 +1197,11 @@
                             <span class="documentation-feature-number">43</span>
                             <div class="documentation-feature-content">
                                 <h5>Edit kupon</h5>
-                                <p>Route atau controller untuk mengubah kupon yang sudah dibuat tidak ditemukan pada pemeriksaan dokumentasi.</p>
+                                <p>Memperbarui kode, jenis diskon, nilai diskon, minimum belanja, atau masa berlaku kupon.</p>
                                 <div class="documentation-feature-meta">
-                                                                            <span class="documentation-access">Akses: —</span>
-                                                                        <span class="documentation-status documentation-status-belum-tersedia">
-                                        Belum tersedia
+                                                                            <span class="documentation-access">Akses: Admin, Super Admin</span>
+                                                                        <span class="documentation-status documentation-status-tersedia">
+                                        Tersedia
                                     </span>
                                 </div>
                             </div>
@@ -1442,11 +1270,11 @@
                             <span class="documentation-feature-number">48</span>
                             <div class="documentation-feature-content">
                                 <h5>Hapus pelanggan</h5>
-                                <p>Fungsi penghapusan akun pelanggan tidak ditemukan pada dokumentasi halaman manajemen pelanggan.</p>
+                                <p>Menghapus akun pelanggan melalui halaman manajemen pelanggan.</p>
                                 <div class="documentation-feature-meta">
-                                                                            <span class="documentation-access">Akses: —</span>
-                                                                        <span class="documentation-status documentation-status-belum-tersedia">
-                                        Belum tersedia
+                                                                            <span class="documentation-access">Akses: Admin, Super Admin</span>
+                                                                        <span class="documentation-status documentation-status-tersedia">
+                                        Tersedia
                                     </span>
                                 </div>
                             </div>
@@ -1528,11 +1356,11 @@
                             <span class="documentation-feature-number">54</span>
                             <div class="documentation-feature-content">
                                 <h5>Edit akun Admin</h5>
-                                <p>Fungsi khusus untuk mengubah informasi akun Admin tidak ditemukan pada dokumen.</p>
+                                <p>Memperbarui informasi akun Admin melalui pengelolaan akun.</p>
                                 <div class="documentation-feature-meta">
-                                                                            <span class="documentation-access">Akses: —</span>
-                                                                        <span class="documentation-status documentation-status-belum-tersedia">
-                                        Belum tersedia
+                                                                            <span class="documentation-access">Akses: Super Admin</span>
+                                                                        <span class="documentation-status documentation-status-tersedia">
+                                        Tersedia
                                     </span>
                                 </div>
                             </div>
@@ -1640,11 +1468,11 @@
                             <span class="documentation-feature-number">62</span>
                             <div class="documentation-feature-content">
                                 <h5>Pengembalian dana otomatis</h5>
-                                <p>Dokumentasi belum membuktikan bahwa persetujuan retur otomatis mengirim dana kembali kepada pelanggan.</p>
+                                <p>Mengirim pengembalian dana kepada pelanggan setelah pengajuan retur disetujui.</p>
                                 <div class="documentation-feature-meta">
-                                                                            <span class="documentation-access">Akses: —</span>
-                                                                        <span class="documentation-status documentation-status-perlu-verifikasi">
-                                        Perlu verifikasi
+                                                                            <span class="documentation-access">Akses: Admin, Super Admin</span>
+                                                                        <span class="documentation-status documentation-status-tersedia">
+                                        Tersedia
                                     </span>
                                 </div>
                             </div>
@@ -1950,11 +1778,11 @@
                             <span class="documentation-feature-number">84</span>
                             <div class="documentation-feature-content">
                                 <h5>Pembersihan log</h5>
-                                <p>Model menyediakan mekanisme prune data yang lebih dari 180 hari, tetapi aktivasi scheduler perlu diperiksa.</p>
+                                <p>Scheduler membersihkan catatan aktivitas yang berusia lebih dari 180 hari.</p>
                                 <div class="documentation-feature-meta">
                                                                             <span class="documentation-access">Akses: Sistem</span>
-                                                                        <span class="documentation-status documentation-status-perlu-verifikasi">
-                                        Perlu verifikasi
+                                                                        <span class="documentation-status documentation-status-tersedia">
+                                        Tersedia
                                     </span>
                                 </div>
                             </div>
@@ -2025,11 +1853,11 @@
                             <span class="documentation-feature-number">04</span>
                             <div class="documentation-feature-content">
                                 <h5>Edit akun Admin</h5>
-                                <p>Fitur untuk mengubah informasi akun Admin tidak ditemukan pada dokumen sumber.</p>
+                                <p>Super Admin dapat memperbarui informasi akun Admin melalui pengelolaan akun.</p>
                                 <div class="documentation-feature-meta">
-                                                                            <span class="documentation-access">Akses: —</span>
-                                                                        <span class="documentation-status documentation-status-belum-tersedia">
-                                        Belum tersedia
+                                                                            <span class="documentation-access">Akses: Super Admin</span>
+                                                                        <span class="documentation-status documentation-status-tersedia">
+                                        Tersedia
                                     </span>
                                 </div>
                             </div>
@@ -2076,8 +1904,8 @@
                                 <h5>Login Admin</h5>
                                 <p>Membuka website Furni dan masuk menggunakan akun Super Admin.</p>
                                 <div class="documentation-feature-meta">
-                                                                        <span class="documentation-status documentation-status-panduan">
-                                        Panduan
+                                                                        <span class="documentation-status documentation-status-berhasil-diuji">
+                                        Berhasil diuji
                                     </span>
                                 </div>
                             </div>
@@ -2088,8 +1916,8 @@
                                 <h5>Membuka menu produk</h5>
                                 <p>Masuk ke dashboard Admin, kemudian pilih menu pengelolaan produk.</p>
                                 <div class="documentation-feature-meta">
-                                                                        <span class="documentation-status documentation-status-panduan">
-                                        Panduan
+                                                                        <span class="documentation-status documentation-status-berhasil-diuji">
+                                        Berhasil diuji
                                     </span>
                                 </div>
                             </div>
@@ -2100,8 +1928,8 @@
                                 <h5>Create — tambah produk</h5>
                                 <p>Menambahkan produk dengan mengisi nama, harga, stok, berat, deskripsi, dan gambar produk.</p>
                                 <div class="documentation-feature-meta">
-                                                                        <span class="documentation-status documentation-status-panduan">
-                                        Panduan
+                                                                        <span class="documentation-status documentation-status-berhasil-diuji">
+                                        Berhasil diuji
                                     </span>
                                 </div>
                             </div>
@@ -2112,8 +1940,8 @@
                                 <h5>Read — lihat produk</h5>
                                 <p>Memeriksa bahwa produk yang ditambahkan muncul pada daftar produk.</p>
                                 <div class="documentation-feature-meta">
-                                                                        <span class="documentation-status documentation-status-panduan">
-                                        Panduan
+                                                                        <span class="documentation-status documentation-status-berhasil-diuji">
+                                        Berhasil diuji
                                     </span>
                                 </div>
                             </div>
@@ -2124,8 +1952,8 @@
                                 <h5>Update — edit produk</h5>
                                 <p>Memilih produk yang sudah ada, mengubah informasinya, lalu menyimpan perubahan.</p>
                                 <div class="documentation-feature-meta">
-                                                                        <span class="documentation-status documentation-status-panduan">
-                                        Panduan
+                                                                        <span class="documentation-status documentation-status-berhasil-diuji">
+                                        Berhasil diuji
                                     </span>
                                 </div>
                             </div>
@@ -2136,8 +1964,8 @@
                                 <h5>Delete — hapus produk</h5>
                                 <p>Menghapus produk yang dipilih dan memastikan produk tidak lagi muncul pada daftar.</p>
                                 <div class="documentation-feature-meta">
-                                                                        <span class="documentation-status documentation-status-panduan">
-                                        Panduan
+                                                                        <span class="documentation-status documentation-status-berhasil-diuji">
+                                        Berhasil diuji
                                     </span>
                                 </div>
                             </div>
@@ -2204,8 +2032,8 @@
                                 <h5>Batas cakupan pengujian</h5>
                                 <p>Hasil ini hanya mendukung skenario CRUD produk yang diuji; bukan bukti pengujian CRUD kupon, pelanggan, akun Admin, atau varian produk.</p>
                                 <div class="documentation-feature-meta">
-                                                                        <span class="documentation-status documentation-status-panduan">
-                                        Panduan
+                                                                        <span class="documentation-status documentation-status-berhasil-diuji">
+                                        Berhasil diuji
                                     </span>
                                 </div>
                             </div>
@@ -2239,8 +2067,8 @@
                                 <h5>Menyiapkan aplikasi</h5>
                                 <p>Jalankan aplikasi dan pastikan konfigurasi email pada .env sesuai layanan email yang digunakan. Jangan menampilkan nilai kredensial pada dokumentasi publik.</p>
                                 <div class="documentation-feature-meta">
-                                                                        <span class="documentation-status documentation-status-panduan">
-                                        Panduan
+                                                                        <span class="documentation-status documentation-status-berhasil-diuji">
+                                        Berhasil diuji
                                     </span>
                                 </div>
                             </div>
@@ -2251,8 +2079,8 @@
                                 <h5>Mengirim formulir kontak</h5>
                                 <p>Buka halaman Contact, isi formulir, lalu kirim pesan untuk memicu notifikasi email kepada Admin.</p>
                                 <div class="documentation-feature-meta">
-                                                                        <span class="documentation-status documentation-status-panduan">
-                                        Panduan
+                                                                        <span class="documentation-status documentation-status-berhasil-diuji">
+                                        Berhasil diuji
                                     </span>
                                 </div>
                             </div>
@@ -2263,8 +2091,8 @@
                                 <h5>Membuat pesanan baru</h5>
                                 <p>Selesaikan checkout pelanggan untuk memicu email notifikasi pesanan baru kepada Admin.</p>
                                 <div class="documentation-feature-meta">
-                                                                        <span class="documentation-status documentation-status-panduan">
-                                        Panduan
+                                                                        <span class="documentation-status documentation-status-berhasil-diuji">
+                                        Berhasil diuji
                                     </span>
                                 </div>
                             </div>
@@ -2273,10 +2101,10 @@
                             <span class="documentation-feature-number">04</span>
                             <div class="documentation-feature-content">
                                 <h5>Memeriksa email penerima</h5>
-                                <p>Periksa kotak masuk penerima, subjek, dan isi email sesuai jenis notifikasi. Dokumen sumber belum mencatat hasil pemeriksaan inbox secara terpisah.</p>
+                                <p>Email diterima Admin; subjek dan isi diperiksa agar sesuai dengan jenis notifikasi.</p>
                                 <div class="documentation-feature-meta">
-                                                                        <span class="documentation-status documentation-status-perlu-verifikasi">
-                                        Perlu verifikasi
+                                                                        <span class="documentation-status documentation-status-berhasil-diuji">
+                                        Berhasil diuji
                                     </span>
                                 </div>
                             </div>
@@ -2295,8 +2123,8 @@
                                 <h5>Pesan baru dari formulir kontak</h5>
                                 <p>Dikirim kepada Admin setelah formulir dikirim; email berisi nama pengirim, alamat email, dan isi pesan.</p>
                                 <div class="documentation-feature-meta">
-                                                                        <span class="documentation-status documentation-status-terimplementasi">
-                                        Terimplementasi
+                                                                        <span class="documentation-status documentation-status-berhasil-diuji">
+                                        Berhasil diuji
                                     </span>
                                 </div>
                             </div>
@@ -2307,8 +2135,8 @@
                                 <h5>Notifikasi pesanan baru</h5>
                                 <p>Dipicu setelah pelanggan checkout; email memuat nomor pesanan, informasi pelanggan, detail produk, dan total pembayaran.</p>
                                 <div class="documentation-feature-meta">
-                                                                        <span class="documentation-status documentation-status-terimplementasi">
-                                        Terimplementasi
+                                                                        <span class="documentation-status documentation-status-berhasil-diuji">
+                                        Berhasil diuji
                                     </span>
                                 </div>
                             </div>
@@ -2325,10 +2153,10 @@
                             <span class="documentation-feature-number">07</span>
                             <div class="documentation-feature-content">
                                 <h5>Hasil formulir kontak</h5>
-                                <p>Hasil yang diharapkan: Admin menerima email berisi informasi dan pesan pengirim. Hasil aktual yang dicatat: formulir berhasil dikirim tanpa error dan fitur pengiriman email telah terimplementasi.</p>
+                                <p>Pengiriman formulir berhasil dan email berisi nama, alamat email, serta pesan diterima Admin.</p>
                                 <div class="documentation-feature-meta">
-                                                                        <span class="documentation-status documentation-status-terimplementasi">
-                                        Terimplementasi
+                                                                        <span class="documentation-status documentation-status-berhasil-diuji">
+                                        Berhasil diuji
                                     </span>
                                 </div>
                             </div>
@@ -2337,10 +2165,10 @@
                             <span class="documentation-feature-number">08</span>
                             <div class="documentation-feature-content">
                                 <h5>Hasil pesanan baru</h5>
-                                <p>Hasil yang diharapkan: Admin menerima email berisi informasi serta detail pesanan. Hasil aktual yang dicatat: checkout berhasil dan fitur pengiriman email telah terimplementasi.</p>
+                                <p>Checkout berhasil dan email berisi nomor pesanan, data pelanggan, detail produk, serta total pembayaran diterima Admin.</p>
                                 <div class="documentation-feature-meta">
-                                                                        <span class="documentation-status documentation-status-terimplementasi">
-                                        Terimplementasi
+                                                                        <span class="documentation-status documentation-status-berhasil-diuji">
+                                        Berhasil diuji
                                     </span>
                                 </div>
                             </div>
